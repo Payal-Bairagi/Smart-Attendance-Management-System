@@ -11,7 +11,7 @@ An original full-stack college project built in Java 17 with Spring Boot, Spring
    ```bat
    java -jar smart-attendance.jar
    ```
-4. Wait for “Attendly ready at http://localhost:8083/”. Open **http://localhost:8083/**.
+4. Wait for “Attendly ready at http://localhost:8084/”. Open **http://localhost:8084/**.
 5. Press Ctrl+C in the console to stop.
 
 ### Option B — Eclipse / Spring Tool Suite (source code)
