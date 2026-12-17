@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173d36">
+<title>Attendly — Smart Attendance</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="login" class="login-screen" hidden>
+  <div class="login-brand">
+    <div class="brand"><span class="brand-logo">A<span>.</span></span> Attendly</div>
+    <div class="login-intro"><div class="eyebrow">SMART ATTENDANCE</div><h1>Every student.<br>Every session.<br><em>Accounted for.</em></h1><p>Manage classrooms, check in with QR codes and turn attendance into meaningful insights.</p>
+      <div class="feature-row"><span>✓ Manual & QR</span><span>✓ Attendance insights</span></div>
+    </div>
+    <small>Attendance management for modern classrooms.</small>
+  </div>
+  <main class="login-main">
+    <div class="login-form">
+      <span class="mobile-brand brand"><span class="brand-logo">A<span>.</span></span> Attendly</span>
+      <h2>Welcome back</h2><p class="muted">Sign in to your attendance workspace.</p>
+      <form id="login-form"><label>Email address<input name="email" type="email" placeholder="you@college.edu" required autocomplete="username"></label><label>Password<input name="password" type="password" placeholder="Enter your password" required autocomplete="current-password"></label><button class="primary full" type="submit">Sign in <span>→</span></button></form>
+      <div id="demo-box" class="demo-box"><p>Local demo accounts</p><div class="demo-buttons"><button data-demo="admin">Admin</button><button data-demo="teacher">Teacher</button><button data-demo="student">Student</button></div><small>Choose a role to fill its sample credentials.</small></div>
+    </div>
+  </main>
+</div>
+<div id="app" class="shell" hidden>
+  <aside id="sidebar">
+    <div class="brand"><span class="brand-logo">A<span>.</span></span> Attendly</div>
+    <div class="workspace"><span class="workspace-icon">▦</span><div><strong>Campus workspace</strong><small id="role-label"></small></div></div>
+    <nav id="nav"></nav>
+    <div class="sidebar-bottom"><button class="nav-button" id="password-btn">⚙ <span>Change password</span></button><button class="nav-button" id="logout-btn">↪ <span>Sign out</span></button></div>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="top-left"><button id="menu-btn" class="icon-button" aria-label="Toggle navigation">☰</button><span id="breadcrumb">Dashboard</span></div><div id="profile" class="profile"></div></header>
+    <main id="content" tabindex="-1"></main>
+    <footer>Attendly · Smart Attendance Management System</footer>
+  </div>
+</div>
+<dialog id="modal"><div id="modal-inner"></div></dialog>
+</body>
+</html>
