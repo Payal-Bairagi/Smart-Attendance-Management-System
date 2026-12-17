@@ -21,7 +21,7 @@ An original full-stack college project built in Java 17 with Spring Boot, Spring
 4. Wait for Maven dependencies to download. If needed, right-click project → Maven → Update Project.
 5. Open `src/main/java/com/attendance/app/AttendanceApplication.java`.
 6. Right-click → Run As → Java Application (or Spring Boot App).
-7. Open **http://localhost:8083/** in your browser.
+7. Open **http://localhost:8084/** in your browser.
 
 ### Option C — Maven CLI
 Install Maven 3.9+ and JDK 17+. In the backend folder:
